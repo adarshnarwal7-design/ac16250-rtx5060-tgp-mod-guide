@@ -1,0 +1,31 @@
+# Firmware / VBIOS / Registry dumps (NEVER commit)
+*.rom
+*.bin
+*.vbios
+*.nvrom
+*.reg
+
+# Binaries / Archives / Installers
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Logs, Backups, Private Drafts
+*.log
+*.bak
+*backup*
+*secret*
+*private*
+reddit-drafts/
+*.3dmark-result
+*.csv
+*.json
+!package.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
